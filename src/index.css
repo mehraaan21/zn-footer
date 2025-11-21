@@ -4,3 +4,12 @@
 @import 'tailwindcss/utilities';
 
 
+/* Chevron Left Cut */
+.clip-chevron-left {
+  clip-path: polygon(100% 0, 0 0, 100% 100%);
+}
+
+/* Chevron Right Cut */
+.clip-chevron-right {
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}

@@ -1,9 +1,12 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  darkMode: "class", // ⭐ REQUIRED FOR DARK MODE ⭐
+
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
+
   theme: {
     extend: {
       keyframes: {
@@ -17,5 +20,6 @@ module.exports = {
       },
     },
   },
+
   plugins: [],
 };
